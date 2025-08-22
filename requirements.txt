@@ -1,0 +1,12 @@
+beautifulsoup4
+joblib
+matplotlib
+numpy
+pandas
+plotly==5.24.1
+requests
+scikit-learn
+seaborn
+streamlit
+textblob
+yfinance
